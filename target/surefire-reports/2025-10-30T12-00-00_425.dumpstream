@@ -1,0 +1,5 @@
+# Created at 2025-10-30T12:00:00.563
+Boot Manifest-JAR contains absolute paths in classpath 'D:\Fiap\ddd-todos\DDD_1TDSPJ\tarefas-app\tarefas-app\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
